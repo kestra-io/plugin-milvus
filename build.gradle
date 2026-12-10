@@ -51,7 +51,7 @@ dependencies {
     compileOnly group: "io.kestra", name: "script", version: kestraVersion
 
     // Milvus official Java SDK
-    implementation "io.milvus:milvus-sdk-java:3.0.13"
+    implementation "io.milvus:milvus-sdk-java:3.0.14"
 }
 
 
